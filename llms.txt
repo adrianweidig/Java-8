@@ -1,0 +1,20 @@
+# Java 8 — Grundlagen und Aufbaukurs
+
+> Java-Lernsammlung mit Beispielen zu objektorientierter Programmierung, Generics, Collections, Threads, JavaFX, Netzwerken, Datenbanken und Graphen.
+
+A German Java course collection covering language basics, object-oriented design, collections, threads, database access and JavaFX examples.
+
+Die Projektpflege ruht seit dem 27.03.2023.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/Java-8/main/README.md)
+- [Lerneinheiten](https://github.com/adrianweidig/Java-8/tree/main/Java%20Lehrgang)
+- [Objekte und Klassen](https://github.com/adrianweidig/Java-8/tree/main/Java%20Lehrgang/1202-OOP)
+- [Collections](https://github.com/adrianweidig/Java-8/tree/main/Java%20Lehrgang/1205-Collections)
+- [Oberflächen mit JavaFX](https://github.com/adrianweidig/Java-8/tree/main/Java%20Lehrgang/1210-GUI-JavaFX15.0.1)
+- [Datenbankbeispiele](https://github.com/adrianweidig/Java-8/tree/main/Java%20Lehrgang/1212-Datenbank)
+
+## Projekthinweise
+
+- [Lizenz](https://raw.githubusercontent.com/adrianweidig/Java-8/main/LICENSE)
